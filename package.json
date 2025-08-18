@@ -47,7 +47,11 @@
     "vercel": "yarn workspace @se-2/nextjs vercel",
     "vercel:login": "yarn workspace @se-2/nextjs vercel:login",
     "vercel:yolo": "yarn workspace @se-2/nextjs vercel:yolo",
-    "verify": "yarn foundry:verify"
+  "verify": "yarn foundry:verify",
+  "export:deploy": "node scripts/updateDeployedContracts.mjs packages/foundry/deployments.sepolia.json",
+  "generate:abi-types": "node scripts/generateAbiTypes.mjs",
+  "verify:sepolia": "node scripts/verifyContracts.mjs packages/foundry/deployments.sepolia.json",
+  "fix:duplicate-route": "node scripts/cleanupDuplicateRoute.cjs"
   },
   "devDependencies": {
     "husky": "~9.1.6",

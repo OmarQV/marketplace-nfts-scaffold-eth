@@ -1,0 +1,17 @@
+{
+  "network": "sepolia",
+  "chainId": 11155111,
+  "blockNumber": 9006839,
+  "timestamp": 1755468990,
+  "deployer": "0xB5eFE57D5CcD5c64cD081dcce2F0507E31cd13AD",
+  "contracts": {
+    "MyToken": {
+      "address": "0x6839F231C33899aD5e3e341397A4D6C5998CBDd4",
+      "txHash": "0x7261c92a9c40b74f5a724ddb702702cf0089a1ee2b07fef8e1add2c84d27881d"
+    },
+    "NFTMarketplace": {
+      "address": "0xcA52d8225f4f54438D1B2e5e6006E71EE61726E2",
+      "txHash": "0x71605ab8864185e9a5b1d557d8df24ad4a57b34365914400b88dbd214d6e0155"
+    }
+  }
+}

@@ -31,11 +31,15 @@ export const Faucet = () => {
   const faucetTxn = useTransactor(localWalletClient);
 
   useEffect(() => {
+    // Solo intentar conectar al nodo local si el usuario está en la red hardhat/foundry.
+    if (ConnectedChain?.id !== hardhat.id) return;
+    let cancelled = false;
     const getFaucetAddress = async () => {
       try {
         const accounts = await localWalletClient.getAddresses();
-        setFaucetAddress(accounts[FAUCET_ACCOUNT_INDEX]);
+        if (!cancelled) setFaucetAddress(accounts[FAUCET_ACCOUNT_INDEX]);
       } catch (error) {
+        // Mostrar mensaje sólo en contexto local; en otras redes no debe dispararse.
         notification.error(
           <>
             <p className="font-bold mt-0 mb-1">Cannot connect to local provider</p>
@@ -52,7 +56,10 @@ export const Faucet = () => {
       }
     };
     getFaucetAddress();
-  }, []);
+    return () => {
+      cancelled = true;
+    };
+  }, [ConnectedChain?.id]);
 
   const sendETH = async () => {
     if (!faucetAddress || !inputAddress) {

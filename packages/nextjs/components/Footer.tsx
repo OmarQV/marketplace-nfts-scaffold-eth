@@ -35,7 +35,7 @@ export const Footer = () => {
                 <Faucet />
                 <Link href="/blockexplorer" passHref className="btn btn-primary btn-sm font-normal gap-1">
                   <MagnifyingGlassIcon className="h-4 w-4" />
-                  <span>Block Explorer</span>
+                  <span>Explorador</span>
                 </Link>
               </>
             )}
@@ -48,13 +48,13 @@ export const Footer = () => {
           <div className="flex justify-center items-center gap-2 text-sm w-full">
             <div className="text-center">
               <a href="https://github.com/scaffold-eth/se-2" target="_blank" rel="noreferrer" className="link">
-                Fork me
+                Fork original
               </a>
             </div>
             <span>·</span>
             <div className="flex justify-center items-center gap-2">
               <p className="m-0 text-center">
-                Built with <HeartIcon className="inline-block h-4 w-4" /> at
+                Construido con <HeartIcon className="inline-block h-4 w-4" /> en
               </p>
               <a
                 className="flex justify-center items-center gap-1"
@@ -69,7 +69,7 @@ export const Footer = () => {
             <span>·</span>
             <div className="text-center">
               <a href="https://t.me/joinchat/KByvmRe5wkR-8F_zz6AjpA" target="_blank" rel="noreferrer" className="link">
-                Support
+                Soporte
               </a>
             </div>
           </div>

@@ -45,6 +45,11 @@ export const ScaffoldEthAppWithProviders = ({ children }: { children: React.Reac
     setMounted(true);
   }, []);
 
+  // Prevent SSR issues with Wagmi
+  if (!mounted) {
+    return <div>Loading...</div>;
+  }
+
   return (
     <WagmiProvider config={wagmiConfig}>
       <QueryClientProvider client={queryClient}>

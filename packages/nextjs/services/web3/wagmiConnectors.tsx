@@ -1,28 +1,18 @@
 import { connectorsForWallets } from "@rainbow-me/rainbowkit";
-import {
-  coinbaseWallet,
-  ledgerWallet,
-  metaMaskWallet,
-  rainbowWallet,
-  safeWallet,
-  walletConnectWallet,
-} from "@rainbow-me/rainbowkit/wallets";
-import { rainbowkitBurnerWallet } from "burner-connector";
-import * as chains from "viem/chains";
+import { coinbaseWallet, ledgerWallet, metaMaskWallet, rainbowWallet, safeWallet, walletConnectWallet } from "@rainbow-me/rainbowkit/wallets";
+// NOTE: burner wallet temporalmente deshabilitado: implementación actual no expone getChainId() y causa error
+// import { rainbowkitBurnerWallet } from "burner-connector";
 import scaffoldConfig from "~~/scaffold.config";
 
-const { onlyLocalBurnerWallet, targetNetworks } = scaffoldConfig;
-
+const runtimeHasWindow = typeof window !== "undefined";
 const wallets = [
   metaMaskWallet,
-  walletConnectWallet,
+  ...(runtimeHasWindow ? [walletConnectWallet] : []),
   ledgerWallet,
   coinbaseWallet,
   rainbowWallet,
   safeWallet,
-  ...(!targetNetworks.some(network => network.id !== (chains.hardhat as chains.Chain).id) || !onlyLocalBurnerWallet
-    ? [rainbowkitBurnerWallet]
-    : []),
+  // burner eliminado por incompatibilidad getChainId
 ];
 
 /**

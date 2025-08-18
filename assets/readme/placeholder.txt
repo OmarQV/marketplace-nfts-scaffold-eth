@@ -1,0 +1,9 @@
+Coloca aquí imágenes para el README. Ejemplos sugeridos:
+- dashboard.png
+- mint.png
+- my-nfts.png
+- modal-list.png
+- offers.png
+
+Luego en README.md puedes referenciarlas con:
+![Dashboard](./assets/readme/dashboard.png)
