@@ -214,13 +214,6 @@ Puedes añadir imágenes en `./assets/readme/` y referenciarlas así:
 ![Ofertas](./assets/readme/offers.png)
 ```
 
-Ejemplo (placeholder, agrega tus capturas reales):
-
-![Placeholder flujo](./assets/readme/dashboard.png)
-
-Si publicas el repositorio en GitHub, las rutas relativas funcionarán automáticamente.
-
-
 ## �🛠️ Comandos Principales
 
 ```bash
@@ -808,7 +801,7 @@ SOFTWARE.
 
 ## 👤 Autor
 
-**OMAR** - *Desarrollador Blockchain Full Stack*
+**OMAR QUISPE VARGAS** - *Desarrollador Blockchain Full Stack*
 
 ### 📊 Estado Actual
 
